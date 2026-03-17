@@ -1,0 +1,21 @@
+.red {
+    color: aliceblue;
+    background-color: red;
+    border-radius: 10px;
+}
+
+.encabezado {
+    background-color: black;
+    padding: 10px;
+}
+
+.blanco {
+    color: aliceblue;
+    margin: 10px;
+}
+
+.nose {
+    background-color: dimgray;
+    border: 3px solid black;
+    margin: 30px;
+}

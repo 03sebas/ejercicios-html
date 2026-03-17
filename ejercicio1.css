@@ -1,0 +1,15 @@
+.ejer {
+    color: rgb(23, 23, 23);
+    background-color: rgb(217, 12, 12);
+    border-radius: 20px solid black;
+}
+
+.undiv {
+    color: aliceblue;
+    background-color: black;
+    padding: 15px;
+}
+
+.espa {
+    margin: 20px;
+}

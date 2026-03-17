@@ -1,0 +1,28 @@
+.ejer {
+    background-color: gold;
+    border-radius: 5px;
+    margin: 1%;
+}
+
+.blanco {
+    color: aliceblue;
+}
+
+.fondo {
+    background-color: blue;
+    padding: 10px;
+}
+
+.red {
+    margin: 30px;
+    color: red;
+    padding: 10px;
+}
+
+.azul {
+    background-color: aqua;
+}
+
+.parrafo {
+    margin: 30px;
+}

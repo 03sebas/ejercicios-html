@@ -1,0 +1,15 @@
+.ejer {
+    color: green;
+    background-color: azure;
+    border-radius: 5px;
+}
+
+.colo {
+    background-color: chartreuse;
+    padding: 10px;
+
+}
+
+.color {
+    color: aliceblue;
+}

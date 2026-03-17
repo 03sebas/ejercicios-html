@@ -1,0 +1,19 @@
+.dorado {
+    background-color: gold;
+    color: black;
+    border-radius: 10px;
+}
+
+.morado {
+    background-color: purple;
+    padding: 10px;
+}
+
+.blanco  {
+    color: aliceblue;
+    margin: 10px;
+}
+
+.espacio {
+    padding: 15px;
+}
